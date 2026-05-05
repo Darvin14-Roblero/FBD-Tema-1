@@ -1,0 +1,11 @@
+"id_clase","nombre_clase","horario","cupo_maximo"
+1,"Yoga Matinal","07:00:00-06:00",20
+2,"Crossfit Pro","08:30:00-06:00",15
+3,"Spinning","09:00:00-06:00",25
+4,"Zumba Fitness","10:00:00-06:00",30
+5,"Levantamiento de Pesas","15:00:00-06:00",10
+6,"Pilates","16:30:00-06:00",15
+7,"Boxeo Recreativo","18:00:00-06:00",12
+8,"Natación Intensiva","19:00:00-06:00",8
+9,"HIIT","20:00:00-06:00",20
+10,"Cuerpo Saludable","21:00:00-06:00",15

@@ -1,0 +1,51 @@
+"id_producto","nombre_producto","precio","stock"
+1,"Pantalla OLED 0.96 pulg",85.82,38
+2,"Microcontrolador ESP32",402.63,41
+3,"Protoboard 830 puntos",128.26,23
+4,"Modulo Bluetooth HC-05",129.98,30
+5,"Arduino Uno R3",277.86,9
+6,"Sensor Ultrasonico HC-SR04",335.50,47
+7,"Modulo Bluetooth HC-05",299.39,84
+8,"Kit de Resistencias (100pcs)",307.34,49
+9,"Pantalla OLED 0.96 pulg",175.05,51
+10,"Sensor Ultrasonico HC-SR04",315.52,15
+11,"Bateria LiPo 3.7V",28.28,32
+12,"Cable USB Tipo B",282.47,54
+13,"Arduino Uno R3",132.70,67
+14,"Sensor Ultrasonico HC-SR04",29.06,104
+15,"Microcontrolador ESP32",315.92,31
+16,"Kit de Resistencias (100pcs)",148.40,38
+17,"Cable USB Tipo B",85.41,50
+18,"Pantalla OLED 0.96 pulg",403.26,24
+19,"Cable USB Tipo B",450.55,22
+20,"Kit de Resistencias (100pcs)",71.61,5
+21,"Pantalla OLED 0.96 pulg",29.35,57
+22,"Cautin 60W Pro",401.71,54
+23,"Multimetro Digital",445.80,56
+24,"Microcontrolador ESP32",26.60,56
+25,"Cable USB Tipo B",69.90,67
+26,"Multimetro Digital",80.78,30
+27,"Kit de Resistencias (100pcs)",131.70,17
+28,"Cautin 60W Pro",66.87,40
+29,"Servomotor SG90",220.16,85
+30,"Servomotor SG90",340.55,37
+31,"Microcontrolador ESP32",143.30,77
+32,"Cautin 60W Pro",342.66,10
+33,"Sensor Ultrasonico HC-SR04",378.16,43
+34,"Cautin 60W Pro",374.28,84
+35,"Microcontrolador ESP32",440.63,89
+36,"Sensor Ultrasonico HC-SR04",433.42,32
+37,"Modulo Bluetooth HC-05",383.73,79
+38,"Kit de Resistencias (100pcs)",202.97,81
+39,"Bateria LiPo 3.7V",201.32,87
+40,"Modulo Bluetooth HC-05",48.92,78
+41,"Modulo Bluetooth HC-05",332.64,104
+42,"Microcontrolador ESP32",230.93,57
+43,"Bateria LiPo 3.7V",232.52,78
+44,"Pantalla OLED 0.96 pulg",350.53,15
+45,"Protoboard 830 puntos",113.06,51
+46,"Cautin 60W Pro",454.34,80
+47,"Cable USB Tipo B",424.64,80
+48,"Kit de Resistencias (100pcs)",66.36,7
+49,"Bateria LiPo 3.7V",128.18,102
+50,"Arduino Uno R3",407.61,51

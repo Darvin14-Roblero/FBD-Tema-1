@@ -1,0 +1,101 @@
+"id_libro","titulo_libro","isbn","id_autor"
+1,"Veinte poemas de amor","978-3-304-5340-6",14
+2,"Bodas de sangre","978-8-262-7855-8",6
+3,"Pedro Páramo","978-8-325-2973-7",39
+4,"Pedro Páramo","978-2-486-6493-8",38
+5,"El Aleph","978-1-445-4474-8",23
+6,"Hasta no verte Jesús mío","978-5-879-8827-4",47
+7,"Hasta no verte Jesús mío","978-7-933-4869-5",3
+8,"Don Quijote de la Mancha","978-2-665-4258-5",16
+9,"Desolación","978-2-356-6046-6",34
+10,"Cien años de soledad","978-3-644-8652-8",13
+11,"Eva Luna","978-2-347-7361-9",11
+12,"Bodas de sangre","978-3-124-2182-8",12
+13,"El Aleph","978-3-796-1857-3",45
+14,"Veinte poemas de amor","978-3-492-8001-3",5
+15,"Bodas de sangre","978-6-275-2919-7",11
+16,"Como agua para chocolate","978-8-442-2056-1",36
+17,"Don Quijote de la Mancha","978-9-174-4231-8",3
+18,"Ficciones","978-7-187-9012-3",13
+19,"Ficciones","978-8-575-4412-9",44
+20,"Ficciones","978-8-967-9758-7",31
+21,"Crónica de una muerte anunciada","978-4-252-9727-9",7
+22,"El Aleph","978-6-123-6847-4",35
+23,"Crónica de una muerte anunciada","978-9-195-7459-5",1
+24,"Cien años de soledad","978-1-360-8342-3",18
+25,"Hasta no verte Jesús mío","978-9-141-9543-7",44
+26,"La casa de los espíritus","978-4-834-4121-2",9
+27,"Pedro Páramo","978-5-649-3319-5",8
+28,"Ficciones","978-8-346-8776-3",18
+29,"Cien años de soledad","978-1-169-2025-8",26
+30,"Veinte poemas de amor","978-9-870-9420-5",40
+31,"La ciudad y los perros","978-7-270-7318-9",45
+32,"Hasta no verte Jesús mío","978-4-697-4228-5",29
+33,"La casa de los espíritus","978-8-736-2805-4",7
+34,"Como agua para chocolate","978-6-957-5219-2",14
+35,"Don Quijote de la Mancha","978-3-744-6804-2",5
+36,"La casa de los espíritus","978-8-717-4670-6",6
+37,"La ciudad y los perros","978-5-704-8120-6",15
+38,"Rayuela","978-8-847-3812-5",25
+39,"La casa de los espíritus","978-3-967-9740-2",37
+40,"Rayuela","978-4-939-9840-8",27
+41,"Desolación","978-8-368-2755-2",37
+42,"Pedro Páramo","978-9-313-1307-9",34
+43,"Bodas de sangre","978-6-583-6683-8",22
+44,"Rayuela","978-5-852-8057-7",2
+45,"Hasta no verte Jesús mío","978-2-773-1433-7",50
+46,"Desolación","978-6-276-8455-8",47
+47,"Pedro Páramo","978-8-430-1534-9",16
+48,"Eva Luna","978-2-902-6092-1",47
+49,"Rayuela","978-6-398-7052-8",24
+50,"La ciudad y los perros","978-7-751-9457-2",23
+51,"Veinte poemas de amor","978-8-186-6686-2",13
+52,"La ciudad y los perros","978-6-393-2080-2",12
+53,"Ficciones","978-3-131-2830-7",42
+54,"Eva Luna","978-4-796-5947-1",25
+55,"La ciudad y los perros","978-1-251-7618-4",31
+56,"La casa de los espíritus","978-9-496-3405-1",25
+57,"Crónica de una muerte anunciada","978-1-258-7163-2",36
+58,"Ficciones","978-5-651-6675-7",13
+59,"Veinte poemas de amor","978-9-328-7472-5",33
+60,"Bodas de sangre","978-2-871-7937-5",45
+61,"Cien años de soledad","978-2-514-4190-1",22
+62,"La casa de los espíritus","978-2-863-3000-4",35
+63,"La ciudad y los perros","978-6-792-8399-5",32
+64,"Eva Luna","978-4-778-5514-6",49
+65,"Hasta no verte Jesús mío","978-3-363-6190-8",22
+66,"Veinte poemas de amor","978-6-996-6499-4",33
+67,"Pedro Páramo","978-2-991-2869-3",48
+68,"La ciudad y los perros","978-8-359-6205-2",36
+69,"Desolación","978-3-480-7852-4",7
+70,"Crónica de una muerte anunciada","978-1-849-7845-9",41
+71,"Bodas de sangre","978-2-450-2721-1",11
+72,"Como agua para chocolate","978-4-370-2045-4",5
+73,"Cien años de soledad","978-8-771-6164-9",37
+74,"La casa de los espíritus","978-9-455-4245-8",49
+75,"Crónica de una muerte anunciada","978-6-291-5388-7",10
+76,"La región más transparente","978-7-276-2930-6",2
+77,"Bodas de sangre","978-3-461-2660-6",36
+78,"Eva Luna","978-3-593-9583-5",44
+79,"Veinte poemas de amor","978-6-295-5003-6",31
+80,"Bodas de sangre","978-8-321-5657-2",50
+81,"Desolación","978-1-830-6940-8",45
+82,"Crónica de una muerte anunciada","978-3-552-3139-9",50
+83,"Veinte poemas de amor","978-9-522-6030-6",46
+84,"Pedro Páramo","978-7-558-5212-4",1
+85,"Crónica de una muerte anunciada","978-6-585-5007-4",16
+86,"El Aleph","978-8-977-1491-4",4
+87,"Crónica de una muerte anunciada","978-8-214-3612-3",47
+88,"Como agua para chocolate","978-3-222-3487-5",39
+89,"La casa de los espíritus","978-1-455-7708-6",5
+90,"Veinte poemas de amor","978-5-971-9603-7",22
+91,"El Aleph","978-5-627-1954-9",6
+92,"Ficciones","978-2-946-2054-9",7
+93,"La casa de los espíritus","978-9-907-1308-2",45
+94,"Don Quijote de la Mancha","978-9-433-9752-4",48
+95,"Crónica de una muerte anunciada","978-5-937-8434-3",4
+96,"Veinte poemas de amor","978-9-151-3115-9",50
+97,"La ciudad y los perros","978-5-126-3770-7",22
+98,"Pedro Páramo","978-1-908-1817-2",6
+99,"La ciudad y los perros","978-3-233-5602-5",20
+100,"La región más transparente","978-6-731-2723-9",8
